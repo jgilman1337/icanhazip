@@ -2,14 +2,14 @@
 
 ## Set your project-specific stuff here
 BIN := icanhazip
-BIN_DIR := ./build
+BIN_DIR := ./bin
 MAIN_DIR := ./cmd
 
 ## ----
 ## DO NOT EDIT BELOW THIS LINE ##
 ## ----
 
-GO := go build
+GO := go build -ldflags="-s -w"
 TARGET  := $(BIN_DIR)/$(BIN)$(EXE)
 BUILD_CMD = $(GO) -o $(TARGET) $(MAIN_DIR)/$(BIN).go
 
