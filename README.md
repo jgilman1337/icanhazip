@@ -14,7 +14,9 @@ This is a simple proof of concept Go project used to demonstrate the following:
 
 ## Building
 
-Simply run `make build` to create a binary, which will be outputted to the [build](./build) directory. To build the cgo version of the binary, run `make build_cgo` instead.
+Simply run `make build` to create a binary, which will be outputted to the [build](./build) directory. 
+
+To build the cgo version of the binary, run `make build_cgo` instead. Ensure `libcurl` is installed before doing this. The necessary package can be found via checking [pkgs.org](https://pkgs.org/search/?q=libcurl) and looking under the listing for your specific Linux distro.
 
 ## 3rd Party Services
 
